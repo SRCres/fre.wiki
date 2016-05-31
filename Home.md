@@ -1,4 +1,5 @@
-`import SignInFormComponent from 'js/components/SignInFormComponent';
+`
+import SignInFormComponent from 'js/components/SignInFormComponent';
 import React from 'react';
 
 import chai, { expect } from 'chai';
@@ -8,4 +9,5 @@ import chaiEnzyme from 'chai-enzyme';
 import sinon from 'sinon';
 
 chai.use(sinonChai);
-chai.use(chaiEnzyme());`
+chai.use(chaiEnzyme());
+`
